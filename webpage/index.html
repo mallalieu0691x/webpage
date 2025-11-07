@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="topnav">
+        <a class="active" href="#home">Home</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+    </div>
+
+
+
+
+    <label for="customer">customer: </label>
+    <select name="Customer" id="customer">
+        <option value="AXIS BANK">AXIS BANK</option>
+        <option value="SBI BANK">SBI BANK</option>
+        <option value="ICICI BANK">ICICI BANK</option>
+    </select>
+
+    <label for="courier">Courier Service: </label>
+    <select name="Courier" id="courier">
+        <option value="BLUE DART">BLUE DART</option>
+        <option value="DTDC EXPRESS">DTDC EXPRESS</option>
+        <option value="EXPRESS PARCEL">EXPRESS PARCEL</option>
+    </select>
+
+    <br />
+
+    <label for="tracking_id"> Tracking id: </label>
+    <input type="text" id="tracking_id" name="tracking_id" placeholder="G-XXXXXXXXXX"> <br />
+
+    <button id="sbtbtn">SUBMIT</button>
+
+    <table id="tbl" border="2">
+        <tr>
+            <th>Date/Time</th>
+            <th>Customer</th>
+            <th>Courier</th>
+            <th>Tracking id</th>
+
+        </tr>
+        <tbody id="table_body">
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body> 
+</html>
